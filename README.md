@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/HasherGhost/LeetCodeSolutions/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/HasherGhost/LeetCodeSolutions/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/HasherGhost/LeetCodeSolutions/tree/master/0054-spiral-matrix) |
 | [0088-merge-sorted-array](https://github.com/HasherGhost/LeetCodeSolutions/tree/master/0088-merge-sorted-array) |
@@ -27,6 +28,7 @@
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/HasherGhost/LeetCodeSolutions/tree/master/0007-reverse-integer) |
+| [0048-rotate-image](https://github.com/HasherGhost/LeetCodeSolutions/tree/master/0048-rotate-image) |
 ## Two Pointers
 |  |
 | ------- |
@@ -40,6 +42,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/HasherGhost/LeetCodeSolutions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/HasherGhost/LeetCodeSolutions/tree/master/0054-spiral-matrix) |
 ## Dynamic Programming
 |  |
